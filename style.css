@@ -3,12 +3,15 @@
     margin: 0;
     padding: 0;
 }
+
 body{
     text-align: center;
 }
+
 .hero, header, footer{
     background-color: #1F2937;
 }
+
 .hero h1{
     font-size: 48px;
     color: #F9FAF8;
@@ -41,6 +44,8 @@ button, .cta-blue-box{
     color: #1F2937;
     font-size: 36px;
     font-weight: 300;
+    padding: 0 170px;
+    text-align: left;
 }
 
 #quote{
@@ -66,6 +71,7 @@ blockquote span{
 .hero{
     text-align: left;
 }
+
 .hero img{
     height: 300px;
     margin-left: 80px;
@@ -103,15 +109,76 @@ header .container{
 
 .card-grid{
     display: flex;
+    padding: 0 100px;
 }
-button{
+
+.hero button{
     padding: 8px 30px;
     margin: 10px 0px;
     color: #E5E7EB;
     font-weight: 600;
     border: none;
 }
+
 .hero .container{
     display: flex;
     align-items: center;
 }
+
+.cta-section .container{
+    display: flex;
+}
+
+.cta-section h3{
+    color: #f1f8ff;
+}
+
+.cta-section p{
+    color: #E5E7EB;
+}
+
+.cta-blue-box{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 24px;
+    padding: 40px 100px;
+    width: 100%;
+    text-align: left;
+    flex-direction: row;
+}
+
+.cta-section button{
+    padding: 8px 30px;
+    margin: 10px 0px;
+    margin-left: auto;
+    color: #E5E7EB;
+    font-weight: 600;
+    border: 2px #f1f8ff solid;
+}
+
+@media (max-width: 768px){
+    .cta-blue-box{
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .cta-section button{
+        margin-left: 0;
+    }
+}
+footer{
+    color: #F9FAF8;
+    padding: 20px;
+}
+
+footer a{
+    color: #f1f8ff;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+footer a:hover{
+    text-decoration: underline;
+}
+
