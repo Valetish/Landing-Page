@@ -58,14 +58,20 @@ blockquote span{
     font-size: 20px;
 }
 
-.image-box{
+.information .image-box{
+    width: 160px;
+    height: 160px;
+    margin: 0 auto;
+    overflow: hidden;
     border: #3882F6 solid 2px;
     border-radius: 10px;
 }
 
-
-.card img{
-    height: 100px;
+.information .card img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
 }
 
 .hero{
