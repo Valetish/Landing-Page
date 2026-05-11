@@ -190,13 +190,31 @@ footer{
     padding: 20px;
 }
 
-footer a{
+footer p{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.github-link{
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
     color: #f1f8ff;
     font-weight: 700;
     text-decoration: none;
 }
 
-footer a:hover{
+.github-icon{
+    width: 14px;
+    height: 14px;
+    object-fit: contain;
+    flex-shrink: 0;
+    display: block;
+}
+
+.github-link:hover{
     text-decoration: underline;
 }
 
