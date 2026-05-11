@@ -58,12 +58,21 @@ blockquote span{
     font-size: 20px;
 }
 
+.information .container {
+    padding-top: 70px;
+}
+.information .container h2{
+    margin-bottom: 60px;
+}
+.information .card {
+    width: 160px;
+}
 .information .image-box{
     width: 160px;
     height: 160px;
     margin: 0 auto;
     overflow: hidden;
-    border: #3882F6 solid 2px;
+    border: #3882F6 solid 3px;
     border-radius: 10px;
 }
 
@@ -72,6 +81,13 @@ blockquote span{
     height: 100%;
     object-fit: cover;
     display: block;
+}
+
+.card-grid{
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    padding: 0 100px;
 }
 
 .hero{
@@ -113,10 +129,6 @@ header .container{
     padding: 100px;
 }
 
-.card-grid{
-    display: flex;
-    padding: 0 100px;
-}
 
 .hero button{
     padding: 8px 30px;
