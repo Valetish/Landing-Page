@@ -1,0 +1,117 @@
+*{
+    font-family: Roboto, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+body{
+    text-align: center;
+}
+.hero, header, footer{
+    background-color: #1F2937;
+}
+.hero h1{
+    font-size: 48px;
+    color: #F9FAF8;
+    font-weight: 900;
+}
+
+.hero p{
+    font-size: 18px;
+    color: #E5E7EB;
+}
+
+header h2{
+    font-size: 24px;
+    color: #F9FAF8;
+}
+
+button, .cta-blue-box{
+    background-color: #3882F6;
+    border-radius: 8px;
+}
+
+.information h2{
+    font-size: 36px;
+    color: #1F2937;
+    font-weight: 900;
+}
+
+.quote-section{
+    background-color: #E5E7EB;
+    color: #1F2937;
+    font-size: 36px;
+    font-weight: 300;
+}
+
+#quote{
+    font-style: italic;
+}
+blockquote span{
+    display: flex;
+    justify-content: flex-end;
+    font-weight: 800;
+    font-size: 20px;
+}
+
+.image-box{
+    border: #3882F6 solid 2px;
+    border-radius: 10px;
+}
+
+
+.card img{
+    height: 100px;
+}
+
+.hero{
+    text-align: left;
+}
+.hero img{
+    height: 300px;
+    margin-left: 80px;
+}
+
+header h2{
+    display: flex;
+    justify-content: flex-start;
+}
+
+header nav ul{
+    display: flex;
+    justify-content: flex-end;
+    list-style-type: none;
+    gap: 20px;
+}
+
+header nav ul li a{
+    color: #F9FAF8;
+    text-decoration: none;
+}
+
+header .container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px;
+}
+
+.container{
+    width: 60%;
+    margin: 0 auto;
+    padding: 100px;
+}
+
+.card-grid{
+    display: flex;
+}
+button{
+    padding: 8px 30px;
+    margin: 10px 0px;
+    color: #E5E7EB;
+    font-weight: 600;
+    border: none;
+}
+.hero .container{
+    display: flex;
+    align-items: center;
+}
